@@ -15,8 +15,8 @@ permissions:
   contents: read
 jobs:
   build:
-    uses: menta-linux/orchestrator/.github/workflows/build-worker.yml@b940ba0e80f1b3fb8f60b0d8f8fbaaa50b520aaa
+    uses: menta-linux/orchestrator/.github/workflows/build-worker.yml@da82ee3c19358b6c0ae96ad0adc837bcb4f5a0b7
     with:
       candidate_id: ${{ inputs.candidate_id }}
       authorization_id: ${{ inputs.authorization_id }}
-      orchestrator_sha: b940ba0e80f1b3fb8f60b0d8f8fbaaa50b520aaa
+      orchestrator_sha: da82ee3c19358b6c0ae96ad0adc837bcb4f5a0b7
